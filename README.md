@@ -185,17 +185,7 @@ Custom enterprise solutions and business process automation.
 
 </div>
 
----
 
-## <img src="https://img.shields.io/badge/05-CONTRIBUTION%20ACTIVITY-8B5CF6?style=for-the-badge" />
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=M-tal7a&theme=tokyo-night&hide_border=true&area=true&bg_color=0D1117&color=9B5CFF&line=06B6D4&point=FFFFFF" width="100%" alt="GitHub Contribution Graph" />
-
-</div>
-
----
 
 ---
 
