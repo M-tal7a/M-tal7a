@@ -189,7 +189,7 @@ Custom enterprise solutions and business process automation.
 
 ---
 
-## <img src="https://img.shields.io/badge/06-CURRENT%20FOCUS-06B6D4?style=for-the-badge" />
+## <img src="https://img.shields.io/badge/05-CURRENT%20FOCUS-06B6D4?style=for-the-badge" />
 
 <div align="center">
 
