@@ -191,9 +191,11 @@ Custom enterprise solutions and business process automation.
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=M-tal7a&bg_color=0D1117&color=9B5CFF&line=06B6D4&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=M-tal7a&theme=tokyo-night&hide_border=true&area=true&bg_color=0D1117&color=9B5CFF&line=06B6D4&point=FFFFFF" width="100%" alt="GitHub Contribution Graph" />
 
 </div>
+
+---
 
 ---
 
