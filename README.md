@@ -33,35 +33,21 @@
 
 ---
 
+
 ## <img src="https://img.shields.io/badge/01-ABOUT%20ME-8B5CF6?style=for-the-badge" />
 
-I'm **Mahmoud Talha**, a Computer Science student at **Helwan National University** and a Software Developer passionate about building practical, scalable, and intelligent software solutions.
+I'm **Mahmoud Talha**, a Computer Science student at **Helwan National University** and a Software Developer passionate about building scalable and intelligent software solutions.
 
-Currently working as an **Odoo Developer at Knowledge BI**, developing enterprise applications, customizing ERP systems, and automating business processes.
+Currently working as an **Odoo Developer at Knowledge BI**, specializing in enterprise applications, ERP customization, and business process automation.
 
-My interests extend across software engineering, full-stack development, data science, and artificial intelligence.
+- 💼 **Currently Working:** Odoo Development & Enterprise Solutions.
+- 🎓 **Education:** Computer Science — Data Science.
+- 💻 **Development:** Python, C#, .NET & Full-Stack Applications.
+- 🧠 **Interests:** Artificial Intelligence & Machine Learning.
+- 🚀 **Goal:** Building software that solves real-world problems.
 
-```python
-class MahmoudTalha:
-    def __init__(self):
-        self.role = "Odoo Developer"
-        self.education = "Computer Science"
-        self.location = "Cairo, Egypt"
+---
 
-        self.languages = [
-            "Python", "C#", "C++", "Java", "JavaScript"
-        ]
-
-        self.interests = [
-            "Software Engineering",
-            "Enterprise Applications",
-            "Data Science",
-            "Artificial Intelligence"
-        ]
-
-    def mission(self):
-        return "Build software that solves real-world problems."
-```
 
 ---
 
